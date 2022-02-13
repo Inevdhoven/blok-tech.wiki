@@ -1,4 +1,3 @@
-# Mijn concept
 ### Concept ideas:
 * Waar je mensen kunt vinden die dezelfde hobby’s in als jij, zodat je het daar met die mensen over kunt hebben.
 * Dieren matchen aan mensen die graag een huisdier willen, bijvoorbeeld van een dierenasiel.

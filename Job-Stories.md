@@ -1,4 +1,4 @@
-### 5 Job Stories:
+## 5 Job Stories:
 Wanneer ik een account aan het aanmaken ben, wil ik kunnen aangeven wat mijn favoriete boeken zijn, zodat ik mensen kan vinden die van dezelfde soort boeken houden.
 
 Wanneer ik aan het zoeken ben naar iemand die dezelfde boeken leuk vind, wil ik kunnen zien wat hij/zij al heeft gelezen en wat de favoriete boeken zijn van die persoon, zodat ik kan zien of die persoon het zelfde leuk vind als ik.

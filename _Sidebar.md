@@ -22,4 +22,4 @@
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
 * [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Resources](https://github.com/Inevdhoven/blok-tech/wiki/Resources)

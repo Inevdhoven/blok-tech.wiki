@@ -1,8 +1,8 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
+* [Ideas & Concept](https://github.com/Inevdhoven/blok-tech/wiki/Concept)
+* [Job Stories](https://github.com/Inevdhoven/blok-tech/wiki/Job-Stories)
+* [Requirements](https://github.com/Inevdhoven/blok-tech/wiki/Requirements-List)
+* [Interface](https://github.com/Inevdhoven/blok-tech/wiki/Interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
 ## Configuration

@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/Inevdhoven/blok-tech/wiki/Job-Stories)
 * [Requirements](https://github.com/Inevdhoven/blok-tech/wiki/Requirements-List)
 * [Interface](https://github.com/Inevdhoven/blok-tech/wiki/Interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Design & Styling](https://github.com/Inevdhoven/blok-tech/wiki/Design)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)

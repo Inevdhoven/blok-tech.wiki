@@ -6,20 +6,22 @@
 * [Design & Styling](https://github.com/Inevdhoven/blok-tech/wiki/Design)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Version Control](https://github.com/Inevdhoven/blok-tech/wiki/Git)
+* [Text Editor](https://github.com/Inevdhoven/blok-tech/wiki/Editor)
+* [Command Line](https://github.com/Inevdhoven/blok-tech/wiki/Command-Line)
+* [Coding standards](https://github.com/Inevdhoven/blok-tech/wiki/Standards)
+* [Linters](https://github.com/Inevdhoven/blok-tech/wiki/Linters)
+* [Deployment](https://github.com/Inevdhoven/blok-tech/wiki/Deployment)
+
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](https://github.com/Inevdhoven/blok-tech/wiki/Templating-engine)
+* [Database structure](https://github.com/Inevdhoven/blok-tech/wiki/Database)
+
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/Inevdhoven/blok-tech/wiki/Javascript)
+* [Component](https://github.com/Inevdhoven/blok-tech/wiki/Component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
+* [Feedback](https://github.com/Inevdhoven/blok-tech/wiki/Feedback)
+* [Progress](https://github.com/Inevdhoven/blok-tech/wiki/Progress)
 * [Resources](https://github.com/Inevdhoven/blok-tech/wiki/Resources)

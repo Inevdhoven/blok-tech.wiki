@@ -1,10 +1,11 @@
-### Concept ideas:
+# Ideas, Concepts & Feature
+## Concept ideas:
 * Waar je mensen kunt vinden die dezelfde hobby’s in als jij, zodat je het daar met die mensen over kunt hebben.
 * Dieren matchen aan mensen die graag een huisdier willen, bijvoorbeeld van een dierenasiel.
 * Mensen vinden die dezelfde boeken leuk vinden, om elkaar aanraders te geven van boeken die je daarna kunt lezen of met elkaar het boek dat jullie hebben gelezen kunnen bespreken.
 * Mensen die van dezelfde soort films en series houden aan elkaar matchen, zodat ze online samen films/series kunnen kijken en uiteindelijk dit samen kunnen kijken.
 
-### Gekozen concept
+## Gekozen concept
 Mijn concept wordt een matching app waar mensen een vriend/vriendin kunnen vinden die dezelfde boeken leuk vinden. Bij het aanmaken van een account moeten ze aangeven wie ze zijn, wat voor soort boeken ze graag lezen en wat hun favoriete boeken zijn. Wanneer ze dit hebben gedaan kunnen ze gaan swipen. Op de kaartjes moeten zij kunnen zien wie die persoon is en wat zij graag lezen en wat hun favoriete boeken zijn. Wanneer zij elkaar beide hebben geliked moeten ze hiervan een melding ontvangen en dan met elkaar kunnen gaan chatten. Zo leren ze elkaar kennen en kunnen ze boeken bespreken en aanraden aan elkaar.
 
 ### What is the target audience going to be?
@@ -21,3 +22,6 @@ Caravan app is een website waar mensen verschillende boekclubs zijn gestart en w
 * De belangrijke onderdelen in de app zijn het maken van een account waar je ook moet kunnen aangeven wat je graag leest. Zoals welke boeken je recentelijk hebt gelezen, welke genres je leuk vind en welke boeken je favorieten zijn.
 * Een ander belangrijk onderdeel is het liken of disliken van mensen, om zo iemand te vinden die echt bij jouw en de boeken die je leest past.
 * Dan is het chatten met elkaar belangrijk, om zo elkaar te leren kennen, boeken met elkaar te delen en te bespreken.
+
+## De feature die ik wil gaan bouwen 
+De feature die ik wil gaan bouwen is de signup pagina en dan wanneer je een account hebt aangemaakt dat je dan kan inloggen. Op de signup pagina moet je je naam, leeftijd, e-mail, aangeven of je mensen in de buurt wilt of mensen die engels kunnen, een aantal favoriete boeken die je hebt gelezen, de genres die je graag leest en je meest recent gelezen boeken kunnen invullen. Zodat deze informatie alvast op je profiel kunnen worden laten zien.

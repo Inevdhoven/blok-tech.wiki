@@ -6,6 +6,7 @@
 * [Design & Styling](https://github.com/Inevdhoven/blok-tech/wiki/Design)
 
 ## Configuration
+* [Readme](https://github.com/Inevdhoven/blok-tech/wiki/Readme)
 * [Version Control](https://github.com/Inevdhoven/blok-tech/wiki/Git)
 * [Text Editor](https://github.com/Inevdhoven/blok-tech/wiki/Editor)
 * [Command Line](https://github.com/Inevdhoven/blok-tech/wiki/Command-Line)
@@ -18,9 +19,9 @@
 * [Database structure](https://github.com/Inevdhoven/blok-tech/wiki/Database)
 
 ## Client-side
+* [Progressive enhancement](https://github.com/Inevdhoven/blok-tech/wiki/Progressive-enhancement)
 * [JavaScript concepts](https://github.com/Inevdhoven/blok-tech/wiki/Javascript)
 * [Component](https://github.com/Inevdhoven/blok-tech/wiki/Component)
-* [Progressive enhancement](https://github.com/Inevdhoven/blok-tech/wiki/Progressive-enhancement)
 
 ## Meta 
 * [Feedback](https://github.com/Inevdhoven/blok-tech/wiki/Feedback)

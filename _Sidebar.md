@@ -20,6 +20,7 @@
 ## Client-side
 * [JavaScript concepts](https://github.com/Inevdhoven/blok-tech/wiki/Javascript)
 * [Component](https://github.com/Inevdhoven/blok-tech/wiki/Component)
+* [Progressive enhancement](https://github.com/Inevdhoven/blok-tech/wiki/Progressive-enhancement)
 
 ## Meta 
 * [Feedback](https://github.com/Inevdhoven/blok-tech/wiki/Feedback)

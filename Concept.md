@@ -18,6 +18,9 @@ Book Club by Bookmovement met deze app download je de app samen met anderen met 
 
 Caravan app is een website waar mensen verschillende boekclubs zijn gestart en waar iedereen aan kan deelnemen. Ook kun je zelf een boekclub starten. Bij de verschillende boekclubs staat welk boek ze aan het lezen zijn wat ze op de plank hebben liggen om daarna te lezen, wie er allemaal mee doen aan de club en wanneer de gaan starten met het lezen van het boek. Het bespreken van de boeken gaat via Discord.
 
+#### Conclusie
+Mijn conclusie is dat ik nog geen app ben tegen gekomen waar je daadwerkelijk word gematcht met iemand die soortgelijke boeken/genres leest. Er zijn wel apps waar je een account kan aanmaken om bij een boekclub te horen of websites waar je zelf een boekclub kan beginnen met Discord, maar er is nog niet echt iets waar je echt zelf kan kijken wie lijkt mij nou leuk om mee in contact te komen om boeken mee uit te wisselen en over boeken te praten. Wat ik dus wil gaan maken is er dus nog niet voor zover ik kon vinden.
+
 ### What are the main user interactions?
 * De belangrijke onderdelen in de app zijn het maken van een account waar je ook moet kunnen aangeven wat je graag leest. Zoals welke boeken je recentelijk hebt gelezen, welke genres je leuk vind en welke boeken je favorieten zijn.
 * Een ander belangrijk onderdeel is het liken of disliken van mensen, om zo iemand te vinden die echt bij jouw en de boeken die je leest past.

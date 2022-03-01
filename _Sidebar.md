@@ -7,6 +7,7 @@
 
 ## Configuration
 * [Readme](https://github.com/Inevdhoven/blok-tech/wiki/Readme)
+* [License](https://github.com/Inevdhoven/blok-tech/wiki/License)
 * [Version Control](https://github.com/Inevdhoven/blok-tech/wiki/Git)
 * [Text Editor](https://github.com/Inevdhoven/blok-tech/wiki/Editor)
 * [Command Line](https://github.com/Inevdhoven/blok-tech/wiki/Command-Line)

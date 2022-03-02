@@ -41,3 +41,6 @@
 * https://dribbble.com/shots/15201406-Dating-Web-Apps-Dashboard
 * https://dribbble.com/shots/7134985-Book-Covers-Design-for-Audiobook-Store
 * https://dribbble.com/shots/7912654-Bucoo-Books-Store-App
+* https://media.s-bol.com/nzJrzMv78LlD/547x840.jpg
+* https://media.s-bol.com/NQgGZrj6zRz/781x1200.jpg
+* https://media.s-bol.com/qQrZmYvpvvv2/546x840.jpg

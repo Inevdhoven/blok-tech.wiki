@@ -48,5 +48,17 @@ De text editors waar ik onderzoek naar ga doen zijn Sublime Text, Atom en VScode
 * Doordat Atom Open Source is kan het zijn dat je vaak moet updaten, omdat het steeds word verbeterd.
 * Er hadden meer functies al ingebouwd kunnen worden inplaats dat je ze als plugin moet installeren.
 
+## Color themes text editor
+Met een color theme kun je de kleur van je text editor aanpassen. Het color theme dat ik gebruik is van Community Material Theme en dan heb je nog keuze tussen verschillende kleuren. Degene die ik gebruik is Darker. Een paar jaar terug heb toen ik VScode had gedownload had ik onderzoek gedaan naar wat voor color themes er werden aangeraden toen kwam Community Material Theme erg vaak op en heb ik deze gedownload. Toen heb ik de verschillende kleuren die ze hebben bekeken en vond ik Darker het fijnst, omdat deze een duidelijk verschil heeft ik kleurtjes en de kleurtjes zijn niet te fel, wat ik erg fijn vind. 
+
+## Extensions
+Voor VScode zijn veel verschillende extensions die je kunt downloaden, ik heb al verschillende extensions gedownload:
+* Live Server, hiermee kun je makkelijk zien hoe je website met de code die je al hebt geschreven eruit ziet.
+* Autoprefixer, hiermee kun je in css makkelijk je css prefixen dus dat er van display: flex; ook display: -ms-flexbox; word gemaakt.
+* Auto Close Tag, met deze extensie word automatisch de tag die je schrijft afgesloten.
+* Auto Rename Tag, met deze extensie word de tag waarvan je de naam aanpast meteen ook de begin of sluit tag mee veranderd.
+* Sass, met deze extensie kun Sass gebruiken schrijven en compillen naar een css bestand.
+* En nog een aantal anderen die handig zijn.
+
 ## Conclusie
 Mijn conclusie is dat VScode en Atom erg op elkaar lijken en beiden vooral veel voordelen hebben en voor mij minder nadelen. Voor mij is Sublime al een no go doordat je er voor moet betalen. Hierdoor zou ik dit al minder snel gaan gebruiken. Doordat Atom en VScode zo erg op elkaar lijken blijf ik toch bij VScode, omdat deze text editor mij erg goed bevalt en ik er al veel verschillende extensies voor heb gedownload.

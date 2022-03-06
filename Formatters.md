@@ -27,3 +27,6 @@ Maakt Prettier:
 `);`
 
 Hierdoor word je code duidelijker te lezen voor je zelf en voor anderen.
+
+## Conclusie
+Mijn conclusie is dat het erg handig is om een formatter te gebruiken, omdat je op deze manier een nette code krijgt. Ik deed eigenlijk altijd zelf mijn code laten inspringen en proberen om altijd dezelfde "" '' te gebruiken. Dit is soms er lastig om echt consistent te blijven doen. Waardoor een formatter als Prettier erg handig is. Ik had Prettier al geïnstalleerd in VScode maar ik gebruikte het eigenlijk nog niet. Ik wil dit nu wel gaan gebruiken, zodat mijn code netter wordt.

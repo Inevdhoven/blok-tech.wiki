@@ -13,6 +13,7 @@
 * [Command Line](https://github.com/Inevdhoven/blok-tech/wiki/Command-Line)
 * [Coding standards](https://github.com/Inevdhoven/blok-tech/wiki/Standards)
 * [Linters](https://github.com/Inevdhoven/blok-tech/wiki/Linters)
+* [Formatters](https://github.com/Inevdhoven/blok-tech/wiki/Formatters)
 * [Deployment](https://github.com/Inevdhoven/blok-tech/wiki/Deployment)
 
 ## Server-side

@@ -35,7 +35,8 @@ Om een goede templating engine te kiezen ga ik onderzoek doen naar drie verschil
 * Het kan voor sommige mensen moeilijk te lezen zijn.
 * De documentatie is eerst erg duidelijk maar later zie je vooral stukken code zonder echte uitleg wat er precies gebeurd.
 
-Volgens de website nam trends worden EJS en Handlebars een heel stuk meer gedownload dan Pug. Zoals je hieronder kan zien.
+Volgens de website npm trends worden EJS en Handlebars een heel stuk meer gedownload dan Pug. Zoals je hieronder kan zien.
+![Het verschil tussen downloads EJS, Handlebars en Pug](https://github.com/Inevdhoven/blok-tech/blob/main/hbs_ejs_pug.png)
 
 ## Conclusie
 Voor mij viel Pug eigenlijk al meteen af omdat je hiervoor een hele nieuwe taal moet leren en het niet tussen je HTML kan neerzetten. Bij EJS vind ik het heel vervelend dat ze daar gebruik maken van het % en = teken voor het invoegen van data. Verder vond ik de documentatie niet heel duidelijk in vergelijking met die van Handlebars, dit was voor mij uiteindelijk de doorslag om voor Handlebars te gaan. Ik heb ook voor Handlebars gekozen, omdat het invoegen van de data veel makkelijker gaat dan bij EJS met {{ }}, ook al kan dit in EJS op een bepaalde manier veranderd worden.

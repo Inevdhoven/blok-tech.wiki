@@ -1,10 +1,10 @@
 # Version Control
 **Mijn favoriete git commando’s zijn:** 
-* git init en git clone om een nieuwe repository lokaal op je laptop te zetten.
-* git shortlog, hiermee worden commits gegroepeerd bij auteur en titel.
-* git branch -m <new-branch-name>, om een branch een nieuwe naam te geven.
-* git diff, om te zien wat de verschillen zijn tussen bestand.
-* git status, om te zien wat de status is van de bestanden en welke je al met git add kunt toevoegen.
+* `git init` en `git clone` om een nieuwe repository lokaal op je laptop te zetten.
+* `git add`, hiermee voeg je bestanden die zijn veranderd toe aan de lijst die je gaat pushen.
+* `git commit -m "Je bericht"`, om aan het bestand dat je toevoegt aan de push lijst een bericht toe te voegen, zodat je weet wat er is veranderd.
+* `git push`, om de bestanden die je met git add hebt toegevoegd naar Github te pushen.
+* `git status`, om te zien wat de status is van de bestanden en welke je al met git add kunt toevoegen.
 
 ## Git strategy
 Voor het vinden van een goede Git strategie om mee te gaan werken heb ik onderzoek gedaan naar hoe je het beste committee messages kan schrijven, of ik branches, issues en projects wil gaan gebruiken. Hieronder kun je lezen wat ik precies wil gaan doen. Verder wil ik Git en GitHub nog beter leren kennen om verder de beste strategie te vinden die bij mij past.

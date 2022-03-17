@@ -3,4 +3,4 @@ Voor het live zetten van onze feature hadden wij de keuze tussen twee verschille
 
 Voor het opzetten van Heroku kreeg ik hulp van een klasgenoot die het al bijna was gelukt. Hierdoor ging het bij mij een stuk makkelijker. Wel liep ik tegen een error op, maar deze konden wij gelukkig redelijk snel oplossen. Deze error kwam doordat `dotenv` niet op de goede manier was geïnstalleerd. Toen ik deze had verwijderd en daarna opnieuw op de goede manier met `npm install dotenv` had geïnstalleerd werkte alles. 
 
-Nu kun je dus mijn website bekijken op https://bookbuddy-bloktech.herokuapp.com/signup
+Nu kun je dus mijn website bekijken op https://bookbuddy-bloktech.herokuapp.com/

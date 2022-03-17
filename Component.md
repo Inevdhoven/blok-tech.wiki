@@ -6,10 +6,22 @@ De html begint in de `main.handlebars`, de header word ingeladen via een partial
 
 Op de pagina `signup.handlebars` word de header weer ingeladen en daarnaast word een formulier getoond. Hiervoor gebruik ik de volgende elementen `form`, `fieldset`, `legend`, `label` en `input`. 
 
-Ook op de pagina `login.handlebars` maakt ik gebruik van een `form` met `fieldset`, `legend` en `input` velden. 
+![Signup HTML](https://github.com/Inevdhoven/blok-tech/blob/main/wiki_images/signup_html.png)
+
+Ook op de pagina `login.handlebars` en `account.handlebars` maak ik gebruik van een `form` met `fieldset`, `legend`, `label` en `input` velden. 
 
 ## CSS
-Op het moment word er gebruik gemaakt van een CSS pagina. Hierin maakt ik gebruik van variabelen voor kleuren en de lettertypes die ik gebruik. Het CSS bestand is verder opgedeeld in eerst een deel algemene CSS en daarna per pagina de css die bij die pagina hoort. Voor mijn CSS heb ik een beetje een structuur zo begin ik bij elk element met de `background`, daarna ga ik naar de `width` en `height`, `padding`, `border`, `margin`, dan `display` met het gene dat daarbij hoort en dan komt de rest. 
+Op het moment word er gebruik gemaakt van een CSS pagina. Hierin maak ik gebruik van variabelen voor kleuren en de lettertypes die ik gebruik. Het CSS bestand is verder opgedeeld in eerst een deel algemene CSS en daarna per pagina de css die bij die pagina hoort. Voor mijn CSS heb ik een beetje een structuur zo begin ik bij elk element met de `background`, daarna ga ik naar de `width` en `height`, `padding`, `border`, `margin`, dan `display` met het gene dat daarbij hoort en dan komt de rest. 
+
+Variabelen die ik gebruik: <br>
+![Voorbeeld CSS variabelen](https://github.com/Inevdhoven/blok-tech/blob/main/wiki_images/variabelen_css.png)
+
+De CSS structuur die ik gebruik:<br>
+![Voorbeeld CSS structuur](https://github.com/Inevdhoven/blok-tech/blob/main/wiki_images/voorbeeld_structuur.png)
 
 ## JavaScript
-Ik heb voor de hele app voor het frontend gedeelte een JavaScript bestand. De bestandje is een soort van in tweeën verdeeld met een deel dat gaat over de signup en een deel dat gaat over de login. Bovenin heb ik een functie die kijkt of het e-mailadres dat is ingevuld wel een e-mailadres is. Daaronder zie je het gedeelte over de signup hier heb ik eerst een aantal variabelen die ik aanmaak om in de functie te gebruiken. Deze staat erbuiten omdat deze ook voor en login gedeelte worden gebruikt.
+Ik heb voor de hele app voor het frontend gedeelte een JavaScript bestand. Het bestandje is een soort van in tweeën verdeeld met een deel dat gaat over de signup en een deel dat gaat over de login. Bovenin heb ik een functie die kijkt of het e-mailadres dat is ingevuld wel een e-mailadres is. Daaronder zie je het gedeelte over de signup hier heb ik eerst een aantal variabelen die ik aanmaak om in de functie te gebruiken. Deze staan erbuiten omdat deze ook voor het login gedeelte worden gebruikt. Voor de functions van signup en login maak ik gebruik van ES6 dit kun je zien aan de arrows die ik gebruik in de functies. 
+
+```
+formSignup.addEventListener('submit', (event) => {});
+```

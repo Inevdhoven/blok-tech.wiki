@@ -1,4 +1,6 @@
 # Resources
+Op deze pagina kun je alle resources die ik gedurende dit project heb gebruikt vinden. Deze resources hebben mij geholpen bij het oplossen van errors, het doen van onderzoek en veel andere dingen.
+
 **Websites:**
 * Baron, M., 2022. 5 Of Your New Favorite (And Free!) Book Club Apps | Book Riot. [online] BOOK RIOT. Available at: <https://bookriot.com/book-club-apps/> [Accessed 10 February 2022].
 * Caravan. 2022. Caravan Clubs. [online] Available at: <https://caravan-node.herokuapp.com/clubs> [Accessed 10 February 2022].
@@ -33,6 +35,16 @@
 * Slant. 2022. Handlebars.js vs EJS. [online] Available at: <https://www.slant.co/versus/181/184/~handlebars-js_vs_ejs> [Accessed 1 March 2022].
 * Handlebarsjs.com. 2022. Introduction | Handlebars. [online] Available at: <https://handlebarsjs.com/guide/> [Accessed 1 March 2022].
 * npm. 2022. express-handlebars. [online] Available at: <https://www.npmjs.com/package/express-handlebars> [Accessed 1 March 2022].
+* Pop17, F., 2022. [online] CodePen. Available at: <https://codepen.io/FlorinPop17/pen/OJJKQeK> [Accessed 11 March 2022].
+* Docs.mongodb.com. 2022. [online] Available at: <https://docs.mongodb.com/manual/core/databases-and-collections/> [Accessed 12 March 2022].
+* Youtube.com. 2022. [online] Available at: <https://www.youtube.com/watch?v=M2u1W2CzXdE> [Accessed 12 March 2022].
+* Youtube.com. 2022. [online] Available at: <https://www.youtube.com/watch?v=m2ZzRZemc98> [Accessed 12 March 2022].
+* Youtube.com. 2022. [online] Available at: <https://www.youtube.com/watch?v=iHOhW-m71SQ> [Accessed 12 March 2022].
+* GitHub. 2022. GitHub - codrkai/node_express_handlebars: tutorial on using Node with Express Handlebars (hbs). [online] Available at: <https://github.com/codrkai/node_express_handlebars> [Accessed 12 March 2022].
+* Mongoosejs.com. 2022. Mongoose v6.2.7: Models. [online] Available at: <https://mongoosejs.com/docs/models.html> [Accessed 12 March 2022].
+* Mongoosejs.com. 2022. Mongoose v6.2.7: Mongoose Tutorials: How to Use `findOneAndUpdate()` in Mongoose. [online] Available at: <https://mongoosejs.com/docs/tutorials/findoneandupdate.html> [Accessed 12 March 2022].
+* BezKoder. 2022. Node.js + MongoDB: User Authentication & Authorization with JWT - BezKoder. [online] Available at: <https://www.bezkoder.com/node-js-mongodb-auth-jwt/> [Accessed 12 March 2022].
+* Webtuts. 2022. Update Data in MongoDB using Node js. [online] Available at: <https://web-tuts.com/update-data-in-mongodb-using-node-js/> [Accessed 12 March 2022].
 
 **Afbeeldingen:**
 * https://dribbble.com/shots/6105207-Dating-App-3

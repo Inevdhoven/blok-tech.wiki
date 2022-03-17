@@ -25,4 +25,5 @@
 * [Component](https://github.com/Inevdhoven/blok-tech/wiki/Component)
 
 ## Meta 
+* [Feedback](https://github.com/Inevdhoven/blok-tech/wiki/Feedback)
 * [Resources](https://github.com/Inevdhoven/blok-tech/wiki/Resources)

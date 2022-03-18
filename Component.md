@@ -30,3 +30,6 @@ Ik heb voor de hele app voor het frontend gedeelte een JavaScript bestand. Het b
 ```
 formSignup.addEventListener('submit', (event) => {});
 ```
+
+### API
+Voor dit project heb ik ook een API toegevoegd, via die API krijgt de gebruiker bij het aanmaken van een account en inloggen een boeken tip die random word ingeladen. Hiervoor heb ik de API Book API gebruikt van [New York Times](https://developer.nytimes.com/) gebruikt.

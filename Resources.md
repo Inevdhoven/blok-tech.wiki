@@ -47,6 +47,7 @@ Op deze pagina kun je alle resources die ik gedurende dit project heb gebruikt v
 * Webtuts. 2022. Update Data in MongoDB using Node js. [online] Available at: <https://web-tuts.com/update-data-in-mongodb-using-node-js/> [Accessed 12 March 2022].
 * code=H10`, F., Schaer, M. and Nargesi, A., 2022. First Heroku deploy failed `error code=H10`. [online] Stack Overflow. Available at: <https://stackoverflow.com/questions/14322989/first-heroku-deploy-failed-error-code-h10> [Accessed 17 March 2022].
 * ESLint - Pluggable JavaScript linter. 2022. List of available rules. [online] Available at: <https://eslint.org/docs/rules/> [Accessed 17 March 2022].
+* Baumgartner, S., 2022. Deconfusing Pre- and Post-processing. [online] Medium. Available at: <https://medium.com/@ddprrt/deconfusing-pre-and-post-processing-d68e3bd078a3> [Accessed 18 March 2022].
 
 **Afbeeldingen:**
 * https://dribbble.com/shots/6105207-Dating-App-3

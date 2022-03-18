@@ -20,7 +20,7 @@ De CSS structuur die ik gebruik:<br>
 ![Voorbeeld CSS structuur](https://github.com/Inevdhoven/blok-tech/blob/main/wiki_images/voorbeeld_structuur.png)
 
 ### Pre/Post processors
-Voor dit project maak ik gebruik van CSS variabelen om de kleuren en lettertypes makkelijker te kunnen aangeven. Verder maak ik geen gebruik van pre proccesors. Het was de bedoeling om ook SCSS te gaan gebruiken, maar hier heb ik helaas niet genoeg tijd voor gehad. Verder heb ik voor het onderdeel post processor een Autoprefixer gebruikt om mijn code te prefixen, waardoor de CSS beter is voor de verschillende browsers die er zijn. De Autoprefixer heb ik vooral gebruikt voor de elementen van felxbox, zodat er bijvoorbeeld -ms- voor komt te staan. Hieronder zal ik een afbeelding plaatsen. 
+Voor dit project maak ik gebruik van CSS variabelen om de kleuren en lettertypes makkelijker te kunnen aangeven (Zie afbeelding bij CSS). Verder maak ik geen gebruik van pre proccesors. Het was de bedoeling om ook SCSS te gaan gebruiken, maar hier heb ik helaas niet genoeg tijd voor gehad. Verder heb ik voor het onderdeel post processor een Autoprefixer gebruikt om mijn code te prefixen, waardoor de CSS beter is voor de verschillende browsers die er zijn. De Autoprefixer heb ik vooral gebruikt voor de elementen van felxbox, zodat er bijvoorbeeld -ms- voor komt te staan. Hieronder zal ik een afbeelding plaatsen. 
 
 ![Pre/Post processors](https://github.com/Inevdhoven/blok-tech/blob/main/wiki_images/post_processor.png)
 

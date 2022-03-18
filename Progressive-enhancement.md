@@ -34,5 +34,7 @@ Ik weet nog niet precies wat voor web API handig is om te gaan gebruiken voor Bo
 **Third party API:**
 Ja, dit lijkt mij handig als ik verder ben met Bookbuddy om toe te passen, zodat de gebruikers van de app boeken kunnen zoeken in de app en deze kunnen toevoegen aan hun favorieten en aan recent gelezen. Op deze manier kunnen andere zien wat hij/zij laatst heeft gelezen of wat hem/haar favoriet is.
 
+Kijk voor de gekozen API op de pagina [Component](https://github.com/Inevdhoven/blok-tech/wiki/Component). Daar staat ook wat die doet.
+
 ## What will happen if JavaScript is disabled? Will it degrade gracefully to HTML & CSS?
 Wanneer de JavaScript word uitgezet kan de gebruiker gewoon nog blijven inloggen, er komen alleen dan geen fout meldingen meer wat er fout gaat. Dit word dan nog wel gedaan wanneer de velden op required staan in de HTML. Hierdoor kan het voor de gebruiker minder duidelijk zijn wat er fout gaat en dus meer tijd kosten om in te loggen. Wanneer de JavaScript wel aan staat kan de gebruiker makkelijker zien wat er fout is aan de berichten die worden gegeven.
